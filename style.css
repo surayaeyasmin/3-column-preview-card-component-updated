@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style-type: none;
+}
+body {
+  width: 100%;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  
+}
+.container {
+  width: 90%;
+  max-width: 900px;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.left-container,
+.middle-container,
+.right-container {
+  flex: 1;
+  display: flex;
+  gap: 1.8rem; 
+  flex-direction: column;
+  color: white;
+  padding: 2.5rem; 
+}
+.left-container {
+  background-color: hsl(31, 77%, 52%);
+}
+.middle-container {
+  background-color: hsl(184, 100%, 22%);
+}
+.right-container {
+  background-color: hsl(179, 100%, 13%);
+}
+.image img {
+  width: 3rem;
+}
+.text-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem; /* 28.8px */
+  
+}
+.paragraph {
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 300;
+  font-size: 1.01rem; 
+  line-height: 1.5rem;
+
+}
+.title {
+  font-family: "Big Shoulders", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+
+}
+
+.button-container {
+  display: flex;
+  align-items: center;
+  border: none;
+  margin-top: 2rem;
+}
+.button-1, .button-2, .button-3 {
+  font-family: "Lexend Deca", sans-serif;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: none;
+  border: 1.5px solid white;
+}
+.button-1 {
+  color: hsl(31, 77%, 52%);
+}
+.button-2 {
+  color: hsl(184, 100%, 22%);
+}
+.button-3 {
+  color: hsl(179, 100%, 13%);
+}
+
+.button-1:hover,
+.button-2:hover,
+.button-3:hover {
+  border: 1.5px solid white;
+  color: white;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+@media screen and (max-width: 710px) {
+.container {
+  width: 100%;
+}
+}
+
+/* Small Tablet (376px – 600px) */
+@media (max-width: 600px) and (min-width: 376px) {
+  .container {
+    flex-direction: column;
+    max-width: 90%;
+  }
+
+.left-container,
+.middle-container,
+.right-container {
+  padding: 2.5rem;
+}
+
+}
+
+@media screen and (max-width: 600px) {
+ .container {
+  display: flex;
+  flex-direction: column;
+ }
+ .left-container,
+ .middle-container,
+ .right-container {
+  width: 100%;
+ }
+}
+
+
